@@ -1,0 +1,15 @@
+[package]
+name = "hierarchical_network"
+version = "1.0.0"
+edition = "2021"
+description = "Production-ready hierarchical neural network with λ stability parameter"
+authors = ["Research Team"]
+
+[dependencies]
+rand = "0.9"
+rand_distr = "0.5"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
